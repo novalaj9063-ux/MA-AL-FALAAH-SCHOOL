@@ -1,3 +1,4 @@
+
 # MA AL-FALAAH SCHOOL
 
 Official portal for MA AL-FALAAH - Excellence in Education, Faith, and Character.
