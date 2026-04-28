@@ -7,4 +7,7 @@ export type ImagePlaceholder = {
   imageHint: string;
 };
 
-export const PlaceHolderImages: ImagePlaceholder[] = data.placeholderImages;
+// Robust export to prevent runtime errors if JSON data is missing or malformed
+export const PlaceHolderImages: ImagePlaceholder[] = (data && Array.isArray(data.placeholderImages)) 
+  ? data.placeholderImages 
+  : [];
