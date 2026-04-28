@@ -1,0 +1,47 @@
+
+{
+  "placeholderImages": [
+    {
+      "id": "school-hero",
+      "description": "Aerial view of a modern school campus",
+      "imageUrl": "https://picsum.photos/seed/school-hero/1920/1080",
+      "imageHint": "modern school building"
+    },
+    {
+      "id": "academic-program-science",
+      "description": "Students working in a science lab",
+      "imageUrl": "https://picsum.photos/seed/science/800/600",
+      "imageHint": "science laboratory"
+    },
+    {
+      "id": "academic-program-humanities",
+      "description": "Library with students reading",
+      "imageUrl": "https://picsum.photos/seed/humanities/800/600",
+      "imageHint": "school library"
+    },
+    {
+      "id": "news-graduation",
+      "description": "Graduation ceremony",
+      "imageUrl": "https://picsum.photos/seed/graduation/800/500",
+      "imageHint": "graduation ceremony"
+    },
+    {
+      "id": "news-sports",
+      "description": "Students playing sports",
+      "imageUrl": "https://picsum.photos/seed/sports/800/500",
+      "imageHint": "school sports"
+    },
+    {
+      "id": "faculty-member-1",
+      "description": "Portrait of a teacher",
+      "imageUrl": "https://picsum.photos/seed/teacher1/400/400",
+      "imageHint": "smiling teacher"
+    },
+    {
+      "id": "faculty-member-2",
+      "description": "Portrait of a teacher",
+      "imageUrl": "https://picsum.photos/seed/teacher2/400/400",
+      "imageHint": "senior professor"
+    }
+  ]
+}
